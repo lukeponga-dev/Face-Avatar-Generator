@@ -1,0 +1,5 @@
+{
+  "name": "Face Avatar Generator",
+  "description": "Generate a social media avatar from your photo using Gemini AI",
+  "requestFramePermissions": []
+}
